@@ -29,4 +29,17 @@ tehnik privabiti nove potencialne kupce in povečati prepoznavnost blagovne znam
 Cool. Prav tako si prizadevajo čim bolj nadzirati izvajanje prodajnega načrta, ki določa
 finančno osnovo za stabilen obstoj in rast celotnega podjetja.
 
-3.) 
+3.) Dejavnosti, s katerimi se podjetje ukvarja:
+
+* Proizvaja in prodaja hladilnih sistemov
+* 1. proizvajalec hladilnikov na svetu
+* 1. proizvajalec hladilnih omar v Ukrajini
+* največji proizvajalec opreme za hlajenje točenega piva
+* Razvoj in izdelava promocijskih materialov
+* 1. proizvajalec promocijskih izdelkov v vzhodni Evropi
+* Storitve v prehrambni in predelovalni industriji
+* Načrtovanje in namestitev opreme v živilski in predelovalni industriji
+* Distribucija izdelkov
+* Servisiranje, popravilo izdelkov
+* Restavracija
+* Platinum krožnik za najboljšo restavracijo v Ukrajini 2014 [1].
