@@ -29,7 +29,7 @@ tehnik privabiti nove potencialne kupce in povečati prepoznavnost blagovne znam
 Cool. Prav tako si prizadevajo čim bolj nadzirati izvajanje prodajnega načrta, ki določa
 finančno osnovo za stabilen obstoj in rast celotnega podjetja.
 
-3.) Dejavnosti, s katerimi se podjetje ukvarja:
+## 3.) Dejavnosti, s katerimi se podjetje ukvarja:
 
 * Proizvaja in prodaja hladilnih sistemov
  1. proizvajalec hladilnikov na svetu
