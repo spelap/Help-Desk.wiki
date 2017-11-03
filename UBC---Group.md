@@ -32,11 +32,11 @@ finančno osnovo za stabilen obstoj in rast celotnega podjetja.
 3.) Dejavnosti, s katerimi se podjetje ukvarja:
 
 * Proizvaja in prodaja hladilnih sistemov
-* 1. proizvajalec hladilnikov na svetu
-* 1. proizvajalec hladilnih omar v Ukrajini
-* največji proizvajalec opreme za hlajenje točenega piva
+ 1. proizvajalec hladilnikov na svetu
+ 1. proizvajalec hladilnih omar v Ukrajini
+* Največji proizvajalec opreme za hlajenje točenega piva
 * Razvoj in izdelava promocijskih materialov
-* 1. proizvajalec promocijskih izdelkov v vzhodni Evropi
+ 1. proizvajalec promocijskih izdelkov v vzhodni Evropi
 * Storitve v prehrambni in predelovalni industriji
 * Načrtovanje in namestitev opreme v živilski in predelovalni industriji
 * Distribucija izdelkov
