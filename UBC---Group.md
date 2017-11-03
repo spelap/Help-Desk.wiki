@@ -42,4 +42,4 @@ finančno osnovo za stabilen obstoj in rast celotnega podjetja.
 * Distribucija izdelkov
 * Servisiranje, popravilo izdelkov
 * Restavracija
-* Platinum krožnik za najboljšo restavracijo v Ukrajini 2014 [1].
+* Platinum krožnik za najboljšo restavracijo v Ukrajini 2014
