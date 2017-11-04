@@ -2,7 +2,7 @@
 
 ## 1) Podjetje UBC Cool in vizija
 
-UBC Cool je podružnica holdinga UBC Group, ki razvija in proizvaja hladilno opremo za pijače
+[UBC Cool](http://www.beer-co.com/) je podružnica holdinga UBC Group, ki razvija in proizvaja hladilno opremo za pijače
 in izdelke.
 Vizija podjetja je ostati vodilni proizvajalec in distributer najrazličnejših hladilnih naprav za
 pivo. Podjetje ima več kot 20 pisarn na petih kontinentih. Temeljijo na nudenju odličnih
