@@ -1,3 +1,5 @@
+## Dobrodošli v repozitoriju podjetja UBC Cool (Help Desk).
+
 ## 1) Podjetje UBC Cool in vizija
 
 UBC Cool je podružnica holdinga UBC Group, ki razvija in proizvaja hladilno opremo za pijače
