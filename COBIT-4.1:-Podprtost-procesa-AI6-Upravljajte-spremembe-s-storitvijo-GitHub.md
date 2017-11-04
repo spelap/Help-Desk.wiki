@@ -1,0 +1,1 @@
+**Kontrolni cilji procesov AI6 podprti s storitvijo GitHub**
