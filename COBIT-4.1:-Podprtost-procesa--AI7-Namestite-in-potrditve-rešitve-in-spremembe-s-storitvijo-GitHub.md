@@ -6,4 +6,7 @@
 * _Ensure that new business applications and changes to existing applications are free from errors_ (skoraj povsem podprto, saj omogoča označevanje stanja napak in tako lahko vidimo, koliko napak še obstaja)
 * _Tracking changes to all configuration items_ (povsem podprto - omogoča sledenjem vsem spremembam na projektu)
 ## **Samodejno podprte metrike procesa AI7 na storitvi GitHub**
+* Number of errors found during internal or external audits regarding the installation and accreditation process
+* Percent of errors found during QA review of installation and accreditation functions
+* Number of changes without required management sign-off before implementation
 ## **Stopnja zrelostnega modela podjetja po procesu AI7 (če uporablja storitev GitHub)**
