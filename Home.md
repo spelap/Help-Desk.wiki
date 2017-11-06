@@ -11,37 +11,20 @@ vidijo v povečanju obsega proizvodnje, povečanju prodaje in zmanjšanju stroš
 Zaradi velikega odhoda delavcev si želijo vzpostaviti boljše delovno okolje, izobraževanja
 delavcev in izdajanje bonusov.
 
-## 2) Poslanstvo podjetja
+## 2) O projektu UBC Cool Help Desk
+Projekt Help Desk je namenjen odpravljanju napak in razreševanju vprašanj, ki se pojavijo znotraj samega podjetja ali pri njihovih strankah. V okviru tega projekta se je razvila spletna aplikacija Help Desk, ki omogoča postavite vprašanja oziroma sporočitev napake. Te napake in vprašanja ima možnost pregledati za to zadolženi zaposleni v podjetju (administrator aplikacije) in jih naprej dodeljevati drugim zaposlenim. Aplikacija zaposlenim v podjetju omogoča pregled njim dodeljenih napak, ter s tem možnost da napako odpravijo ali odgovorijo na zastavljeno vprašanje.  
 
-Poslanstvo podjetja je zagotoviti visoko kakovostno hlajenje in s tem pridobiti neizpodbitno
-zaupanje v očeh strank oz. potrošnikov. S svojimi hladilniki želijo primarno zagotoviti uspeh
-kupcev teh hladilnikov in njihovih strank. Kupcu ponujajo izdelke, ki so kvalitetni in preprosti
-za uporabo, kar zagotavlja potrošnikovo zadovoljstvo. Za kupce ustvarjajo hladilne, časovno
-testirane izdelke, ki delujejo z zagotovljeno zanesljivostjo in jasnostjo. Zagotavljajo, da se tudi
-ob najbolj vročih dneh njihovim strankam ni potrebno obremenjevati z nepotrebnimi skrbmi
-in stroški. Poleg stabilnosti svojim strankam zagotavljajo še močno konstrukcijo
-zamrzovalnikov in vitrin, kar še dodatno poveča privlačnost strankinih izdelkov v očeh
-njihovih kupcev [1]. Njihovo poslanstvo odraža njihovo ključno tržno prednost - sposobnost
-prodaje, dostave blaga kupcu in s tem zadovoljitve potreb naročnika [2].
-Poslanstvo kadrovskega oddelka je zaposlovati kvalificirano in usposobljeno osebje ter
-izboljšati organizacijsko strukturo. Stremijo k vzajemnem razumevanju, jasni razporeditvi
-vlog in nalog ter osredotočanju na strateško pomembne naloge.
-Poslanstvo prodajnega oddelka je izboljšati učinkovitost podjetja, s pomočjo obstoječih
-tehnik privabiti nove potencialne kupce in povečati prepoznavnost blagovne znamke UBS
-Cool. Prav tako si prizadevajo čim bolj nadzirati izvajanje prodajnega načrta, ki določa
-finančno osnovo za stabilen obstoj in rast celotnega podjetja.
+## 3) Vabljeni k sodelovanju pri projektu Help Desk
+Prednosti vašega sodelovanja na projektu:
+* sodelovali boste pri razvoju aplikacije, ki se jo uporablja po celem svetu
+* aplikacija predstavlja novo generacijo aplikacij, ki so namenjene javljanju napak in pomoči strankam
+* dopolnite svoje obstoječe znanje in ga dogradite s sodelovanjem na tem projektu
+* podajte svoje mnenje in opažanja glede projekta
 
-## 3.) Dejavnosti, s katerimi se podjetje ukvarja:
+## 4) Začnite zdaj
+Veselimo se vaše dodane vrednosti k projektu ter vas vabimo, da nam zaupate vaše povratne informacije glede projekta, saj nam te veliko pomenijo. S pomočjo vašega sodelovanja lahko dosežemo najboljše rezultate.
 
-* Proizvaja in prodaja hladilnih sistemov
- 1. proizvajalec hladilnikov na svetu
- 1. proizvajalec hladilnih omar v Ukrajini
-* Največji proizvajalec opreme za hlajenje točenega piva
-* Razvoj in izdelava promocijskih materialov
- 1. proizvajalec promocijskih izdelkov v vzhodni Evropi
-* Storitve v prehrambni in predelovalni industriji
-* Načrtovanje in namestitev opreme v živilski in predelovalni industriji
-* Distribucija izdelkov
-* Servisiranje, popravilo izdelkov
-* Restavracija
-* Platinum krožnik za najboljšo restavracijo v Ukrajini 2014
+## 5) Uporabne povezave
+* [UBC Group](http://beer-co.ca/)
+* [Prototip Help Desk](https://gomockingbird.com/projects/x58khj5)
+
