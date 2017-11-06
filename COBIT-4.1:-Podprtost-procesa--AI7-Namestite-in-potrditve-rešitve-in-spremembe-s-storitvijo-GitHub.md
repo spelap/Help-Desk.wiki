@@ -10,3 +10,4 @@
 * Percent of errors found during QA review of installation and accreditation functions
 * Number of changes without required management sign-off before implementation
 ## **Stopnja zrelostnega modela podjetja po procesu AI7 (če uporablja storitev GitHub)**
+* 3 Defined
